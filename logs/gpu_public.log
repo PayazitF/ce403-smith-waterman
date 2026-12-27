@@ -1,0 +1,12 @@
+naive 10 10 best=4 i=3 j=5 checksum=53 time=0.000320
+tiled 10 10 best=4 i=3 j=5 checksum=53 time=0.000229
+opt 10 10 best=4 i=3 j=5 checksum=53 time=0.000248
+naive 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.008854
+tiled 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.001064
+opt 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.000748
+naive 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.023474
+tiled 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.002267
+opt 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.001619
+naive 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.115111
+tiled 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.018961
+opt 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.012696

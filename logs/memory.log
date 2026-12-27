@@ -1,0 +1,16 @@
+== sw_seq
+best=78 i=46088 j=59751 checksum=2289519520 time=10.651917
+	Maximum resident set size (kbytes): 3200
+== sw_omp_tiled
+best=78 i=46088 j=59751 checksum=2289519520 time=2.788151
+	Maximum resident set size (kbytes): 2560
+== sw_mpi (one line per rank)
+best=78 i=46088 j=59751 checksum=2289519520 time=2.611246
+max_rss_kb=21732
+max_rss_kb=21616
+max_rss_kb=21680
+max_rss_kb=21764
+max_rss_kb=21608
+max_rss_kb=21748
+max_rss_kb=21632
+max_rss_kb=21784

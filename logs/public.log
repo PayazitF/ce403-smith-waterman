@@ -1,0 +1,16 @@
+sw_seq 10 10 best=4 i=3 j=5 checksum=53 time=0.000000
+sw_omp_diag 10 10 best=4 i=3 j=5 checksum=53 time=0.041126
+sw_omp_tiled 10 10 best=4 i=3 j=5 checksum=53 time=0.010328
+sw_mpi 10 10 best=4 i=3 j=5 checksum=53 time=0.000542
+sw_seq 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.000947
+sw_omp_diag 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.016714
+sw_omp_tiled 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.039826
+sw_mpi 1000 1000 best=22 i=356 j=813 checksum=1026557 time=0.000575
+sw_seq 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.005376
+sw_omp_diag 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.088392
+sw_omp_tiled 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.018249
+sw_mpi 2000 3000 best=24 i=1994 j=2135 checksum=6187447 time=0.002436
+sw_seq 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.372195
+sw_omp_diag 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.135804
+sw_omp_tiled 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.171840
+sw_mpi 20000 20000 best=32 i=4969 j=18131 checksum=411094352 time=0.104312

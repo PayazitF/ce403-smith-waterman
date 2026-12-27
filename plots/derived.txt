@@ -1,0 +1,28 @@
+alpha = 1.988e-07 s   beta = 6.957e-11 s/byte
+t_c = 9.831e-10 s   P = 8
+predicted optimal Bh* = 15.2
+Bh=4 measured=0.431 predicted=0.199 ratio=2.17
+Bh=16 measured=0.434 predicted=0.198 ratio=2.19
+Bh=64 measured=0.462 predicted=0.199 ratio=2.32
+Bh=256 measured=0.462 predicted=0.206 ratio=2.24
+Bh=1024 measured=0.489 predicted=0.237 ratio=2.07
+Bh=4096 measured=0.680 predicted=0.342 ratio=1.99
+Bh=8192 measured=0.943 predicted=0.483 ratio=1.95
+mpi_strong: P=1 time=1.532 speedup=1.00 efficiency=1.00
+mpi_strong: P=2 time=0.772 speedup=1.99 efficiency=0.99
+mpi_strong: P=4 time=0.419 speedup=3.65 efficiency=0.91
+mpi_strong: P=8 time=0.450 speedup=3.40 efficiency=0.43
+mpi_weak: P=1 time=1.496 efficiency=1.00
+mpi_weak: P=2 time=1.546 efficiency=0.97
+mpi_weak: P=4 time=1.682 efficiency=0.89
+mpi_weak: P=8 time=3.298 efficiency=0.45
+| version | workers | N x M | time (s) | GCUPS | speedup (laptop seq) | speedup (GPU host seq) |
+|---|---|---|---|---|---|---|
+| seq | 1 | 100000 x 100000 | 10.163 | 0.984 | 1.00 | - |
+| omp_diag | 8 | 100000 x 100000 | 3.534 | 2.829 | 2.88 | - |
+| omp_tiled | 8 | 100000 x 100000 | 2.793 | 3.580 | 3.64 | - |
+| mpi | 8 | 100000 x 100000 | 2.554 | 3.915 | 3.98 | - |
+| seq (GPU host) | 1 | 100000 x 100000 | 23.979 | 0.417 | 0.42 | 1.00 |
+| naive | 1 | 100000 x 100000 | 0.675 | 14.816 | 15.06 | 35.53 |
+| tiled | 1 | 100000 x 100000 | 0.236 | 42.296 | 42.99 | 101.42 |
+| opt | 1 | 100000 x 100000 | 0.155 | 64.424 | 65.47 | 154.48 |
